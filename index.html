@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Page Title</title>
+</head>
+<body>
+
+
+
+</body>
+</html>
+
+
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Notícias de Futebol</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+    <h1>Notícias de Futebol</h1>
+    <nav>
+        <a href="#noticias">Notícias</a>
+        <a href="#transferencias">Transferências</a>
+        <a href="#analises">Análises</a>
+        <a href="#contato">Contato</a>
+        <a href="#comentarios">Comentários</a>
+    </nav>
+</header>
+
+<section id="noticias">
+    <h2>Últimas Notícias</h2>
+    <div class="noticia">
+        <h3>Clube A conquista título</h3>
+        <p>O Clube A venceu o campeonato após uma final emocionante...</p>
+    </div>
+    <div class="noticia">
+        <h3>Transferência do Jogador B</h3>
+        <p>O Jogador B mudou de clube por uma quantia recorde...</p>
+    </div>
+</section>
+
+<section id="transferencias">
+    <h2>Transferências Recentes</h2>
+    <ul>
+        <li>Clube X para Clube Y - Jogador Z</li>
+        <li>Clube A para Clube B - Jogador W</li>
+    </ul>
+</section>
+
+<section id="analises">
+    <h2>Análises</h2>
+    <article>
+        <h3>Análise do Campeonato</h3>
+        <p>Este artigo analisa o desempenho das equipes nesta temporada...</p>
+    </article>
+</section>
+
+<!-- Seção de Contato -->
+<section id="contato">
+    <h2>Fale Conosco</h2>
+    <form id="contatoForm">
+        <label for="nome">Nome:</label><br>
+        <input type="text" id="nome" name="nome" required><br><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" required></textarea><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- Seção de comentários -->
+<section id="comentarios">
+    <h2>Comentários</h2>
+    <div id="lista-comentarios"></div>
+    <form id="comentarioForm">
+        <input type="text" id="nomeComentario" placeholder="Seu nome" required><br><br>
+        <textarea id="comentario" rows="3" placeholder="Seu comentário" required></textarea><br>
+        <button type="submit">Enviar Comentário</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Notícias de Futebol. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
